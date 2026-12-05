@@ -22,6 +22,7 @@ func (r *Rate) UnmarshalText(text []byte) error {
 	}
 
 	*r = Rate(val)
+
 	return nil
 }
 
